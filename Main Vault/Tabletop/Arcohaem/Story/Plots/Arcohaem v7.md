@@ -394,6 +394,7 @@ Travelling through the Howling Front and getting to that Gala, alone
 
 **Chapter 36**
 - Grand reveal that C.K. is probably Chancellor Kaul, since the public record is now that they're traitors and are on the run. 
+- Level up to 15
 
 **Chapter 37: Terrik IV**
 - Epilogue
@@ -477,6 +478,7 @@ Getting to the redistribution center, and confronting how much they've changed
 - They may have to defeat them and walk away from the wounded Crusaders. "My father made that shield--it doesn't belong to you!"
 - They may end up convincing them to join them
 - They may end up killing them all
+- Level up to 16
 
 **Chapter 48: Terrik VIII**
 - Terrik pt. 5 (second half)
@@ -580,6 +582,7 @@ The climax of the story, and the resolution of the story's themes: mankind isn't
 - The Wraith's death is somber. He has some choice words for everyone, remains unrepentant, and cries that they're letting things go back to how they were. Before he dies, he tells them that once they destroy Amalgamma, they'll have to contend with Malfaust. The only way out is the one Kaul built, which takes you, you guessed it, directly into Malfaust's lair. They have no chance of defeating him. 
 - He dies and the Wolves have to sit with it. 
 - Amalgamma can be awakened. Once they do, everything begins to shake and distort. It takes Terrik's body and warps it away. The entire facility is destroyed as Amalgamma removes itself. They teleport out...
+- Level up to 17
 
 ###### Part 17: Final Judgement
 **Chapter 65**

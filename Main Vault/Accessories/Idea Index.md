@@ -3,6 +3,13 @@ I think I like high concept worlds and ideas grounded with realistic characters.
 I like themes related to morality, time, and self-worth. 
 
 ##### Characters
+**Names**
+Neptune: Triton, Nereid, Naiad, Thalassa, Despina, Galatea, Larissa, Proteus, Halimede, Psamathe, Sao, Laomedeia, Neso, and Hippocamp.
+Uranus: Miranda, Ariel, Umbriel, Titania, Oberon. 
+Mars: Phobos, Deimos
+Keiper Belt
+Arrokoth
+
 **Kenny Lewis**
 A hopeful child who's dad is fighting in the war. He believes he's coming back and refuses to let go of that. He hasn't killed anyone, but he's willing to fight bad guys to protect his mom. He views himself as the protector of his family, so he takes very bold risks. No matter how bad he wants to help, he's still a pretty weak and naive 9 year old. 
 
@@ -211,6 +218,10 @@ A species that is so full of hate and malice that a single one would kill everyt
 	4. They can't let them attack head on
 	5. They can't let them predict their behaviors
 
+**Rock n Roll Space Patrol**
+	Do an entire campaign set in the universe of Rock n Roll Space Patrol: Action is Go!
+	Add a bunch of depth and character to something that didn't mean to have it. Make something compelling out of nothing. 
+
 ##### Plot Elements
 **Betrayal**
 Seed a betrayal from the beginning from one of the party members. Incompatible character with incompatible motivations and incompatible attachments. Give them a reasonable motivation, a ticking clock, and genuine stakes. End with a climactic competitive PVP system breakdown and get players into it.
@@ -280,6 +291,8 @@ A realm where one's actions are symbolized. This one is tough to explain, but es
 **Love What You Do**
 Two people who love what they do finding a worthy rival and having fun banter like in Princess Bride. "You seem a decent fellow, I hate to kill you." "You seem a decent fellow, I hate to die."
 
+**The Family Tree of the Time Travelers**
+IN a world of time travel, people are their own grandparents, are produced paradoxically, or have relationships spanning confusing generation gaps that don't make sense. I just like the idea of an incomprehensible family tree.
 
 ##### Mechanics
 **Stress Management**

@@ -246,6 +246,3 @@ Examines how people view themselves and how others interpret them based on class
 	The purchase and use of certain products to make a social statement about status. 
 	Carrying pricey but eco-friendly water bottles communicates a person's social standing, or what they'd like others to believe their social standing is. 
 
-
-
-

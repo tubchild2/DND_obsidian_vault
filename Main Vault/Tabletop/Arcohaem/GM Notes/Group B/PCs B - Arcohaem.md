@@ -28,24 +28,84 @@ In 1261, [[Kragknull]] and [[Finn]] retired. This is when the new recruits joine
 - During the battle of Kedrik, Arrius gave his life to save a family of Harengon from a [[Frigoshia|Frigoshian]] mage. 
 - Rikkix was separated during a blizzard, and hasn't been found. 
 
-Past Missions:
-- Duel with the Red Knight. The Red Knight is a mysterious third-party that roams the [[Arcohaem|Arcohaemian]] plains searching for murderers. He's slaughtered countless camps of [[Frigoshia|Frigoshian]] and Republic soldiers. Back when Arrius was still in the party, he had an encounter with him. The Red Knight created a wall of fire around them and challenged Arrius to a duel. Arrius outfought him 3 times, so the Red Knight decided to let him go. He was never seen by the Wolves again. Legends say he was cursed with more power than he can ever use, so now he roams as a symbol of power and justice. A mythological symbol of the faults in both sides of the war.
+
+### Relationships and Beliefs
+**Ron**
+- Likes: Iona, Rorik, Tinkle Winkler
+- Neutral: Olaf
+- Dislikes: Lukas (for revealing information)
+- Rethinking his actions regarding killing Frigoshians
+- Starting to hate the Republic, but still prefers it over Frigoshia
+Liked: 2
+Neutral: 1
+Disliked: 2
+Popularity: 0
 
 
-### Character
-Picture
-
-Played by
-
-Species
-Class
-Background
-
-Overview
-Goal
-Theme
+**Lukas**
+- Likes: 
+- Neutral: Tinkle Winkler, Olaf
+- Dislikes: Rorik, Iona, Ron (for letting people die)
+- Starting to judge his violent actions on a person to person basis
+- Believes the Republic is widely good, and that Frigoshia is widely bad
+Liked: 0
+Neutral: 2
+Disliked: 3
+Popularity: -3
 
 
+**Rorik**
+- Likes:
+- Neutral: 
+- Dislikes: Ron, Lukas, Tinkle Winkler, Iona, Olaf (for being unprofessional)
+- Works for the Republic to escape from thinking about his wife and for money
+- Feels the Republic is hiding something from them, but still mostly trust them
+- Despises Frigoshia
+Liked: 1
+Neutral: 3
+Disliked: 1
+Popularity: 0
+
+
+**Iona**
+- Likes: Tinkle Winkler, and Ron
+- Neutral: Lukas, Rorik, Olaf
+- Dislikes: 
+- He was put into the military without his consent, and only stayed because it felt like family. 
+- People are showing their true colors. Lukas isn't behaving like he once was. Everyone is rash, selfish, and evil.
+- He feels lied to, and wants to leave and reunite with Kezlov. He feels homesick.
+- Doesn't care who wins the war, he just wants freedom.
+- He knows that what he's doing is wrong. 
+Liked: 2
+Neutral: 1
+Disliked: 2
+Popularity: 0
+
+
+**Tinkle Winkler**
+- Likes: 
+- Neutral: Iona, Rorik, Lukas, Ron, Olaf
+- Dislikes:
+- Currently preoccupied with his chips and his nation; doesn't really care or understand what he does or for who.
+- Feels good about his and the party's actions, as he recently made chips (good)
+- He's a bit mixed on Frigoshia and the Republic: the Frigoshians like chips (good), and they aren't all bad. Except that one guy who insulted him, he wasn't cool.
+Liked: 3
+Neutral: 1
+Disliked: 1
+Popularity: 2
+
+
+**Olaf**
+- Likes: Iona, Tinkle Winkler, Ron
+- Neutral: Rorik
+- Dislikes: Lukas
+- Olaf is a fan of his work. He thinks a good person because he's popular.
+- Olaf doesn't like the Republic because they're suspicious.
+- Olaf likes Frigoshia because he can kill, torture, and rob from them.
+Liked: 0
+Neutral: 4
+Disliked: 1
+Popularity: -1
 
 
 ### Gray

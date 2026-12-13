@@ -18,7 +18,7 @@ A more relaxed city made up of farms and a couple
 **Lord Cid's Mansion**
 
 **Lord Contos' Mansion**
-Coby Contos is the trapper. He's a 28 year old man and he's a rat. He drinks a lot and isn't very present in Timmy's life. He can't fight but he's clever and good at setting traps. They'll hopefully avoid him early on. Father of Little Timmy Contos, and husband to Vivian Contos. 
+Coby Contos is the trapper. He's a 28 year old man and he's a rat. He drinks a lot and isn't very present in Timmy's life. He can't fight but he's clever and good at setting traps. They'll hopefully avoid him early on. Father of Little Timmy Contos, and husband to Vivian Contos. He's a bald man with pale skin and thin blond eyebrows. 
 
 **Farm and Food**
 - Butchers

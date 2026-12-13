@@ -186,7 +186,7 @@ They didn't sleep. A newfound unadulterated hatred for Frigoshia was boiling ove
 ### Chapter 9: Rain Fire!
 It had been a couple days since the incident with Alric. Erik was still travelling with them. They'd moved out of Freyrhage and into Beirdall. It was completely surrounded by water, and was easily accessible from Karlstad, making its western river a deeply contested territory in the front. It was the only time in their journey to Torhild where they'd likely encounter some battle.
 
-At about 4 in the morning, the Wolves heard something in the woods. 
+At about 4 in the morning, the Wolves heard something in the woods.
 
 ![[call.wav]]
 
@@ -758,3 +758,175 @@ Iona's dream was a little bit more ambiguous. It was about the anxiety he feels 
 Because of Olaf's unique sense of morality, (or lack thereof) the same cognitive conditions didn't result in a nightmare. He recognized that the monks didn't like what he was doing so he killed them and moved on. He did whatever he wanted and no one could stop him. 
 
 All of the dreams had similar elements related to morality and independence. These were most likely brought on by Kragknull's death. But, there's more to them that'll have to wait until the next chapter...
+# Part 6 - Ethnocentrism
+### Chapter 19: Into Torhild
+Awakening from their horrible nightmares, the Wolves begin to hear a loud beeping noise coming from their communicators. Something is wrong with them, and they need to be reset. Ron and Olaf gather them up and detach the plate from the back. Ron isn't the most technologically astute person in the world, but the adrenaline and paranoia from his dream gave him an unnatural perceptiveness, allowing him to quickly identify the basic components of the communicator. 
+
+Obvious enough was the reset button, which was next to the loud, blinking red LED. But, what was strange, was that the device was split into two separate sections, that at no point touched. The primary half related to the actual communication, and was branded with the octagonal insignia of Terragon, which (as Ron remembered) makes the world's most advanced computers. Ron's no expert, but that seems a bit above these communicator's level. Maybe it was because some variants can send pictures, but who knows!
+
+The other half was another story though. There was a clock, an aerosol unit, a geolocator, and a canister of gray fluid. There's a tiny label on it that says it contains trace amounts of ketamine, midazolam, and MDMA. Olaf removes the canisters from everyone except Tinkle Winkler, who said he'd willingly let them keep it in his communicator to see what it does. 
+
+They reset the communicators, the beeping stops, and some gears spin, reset, and click back into place. Once reset, a communication comes through. Lukas is about to ask Kaul what was wrong with the communicators, but Ron stops him. He wants to know what Kaul has to say.
+
+Apparently, the Frigoshians claimed Karlstad, and are on a warpath to Hephaestus. They're winning the war, which makes their mission all the more important. He seemed to be a little uncomfortable with something. He told them to be super careful, as anyone as young as 8 could be fully trained in combat. They said their goodbyes, and continued on into Torhild.
+
+Rounding the final corner of the Basilisk's Pass, they saw an odd cave up on the hill. Iona, Lukas, Tinkle Winkler, and Ron all felt strangely compelled to enter the cave: like they smelled something nostalgic. Olaf climbed up to check it out. Inside, he found a naked, sleeping, fat, dwarvish body poorly covered by animal skins. He rolled over, and to their shock, somehow, in front of them was Rorik Valgok. 
+
+
+> [!QUOTE] Rorik's Story
+> A little over a year ago, the Wolves of Arcohaem were fighting around Beirdall. During the fight, Rorik was hit by a shell and fell into a 50 foot ravine, where he was presumed dead. The thick fog made it impossible to confirm his death. The Wolves were then flanked by enemy forces, forcing them to retreat prematurely. 
+> 
+> Rorik barely survived and spent the next 12 hours attempting to repair his broken body. Unfortunately, he was discovered by the Frigoshians before he was able to get very far. Despite his best efforts, they knocked him unconscious and restrained him. He was placed into the back of a wagon and taken north. Rorik was given limited food and water and left almost entirely exposed to the elements. 
+> 
+> After 6 days of travel, a guard entered the wagon and knocked him unconscious. When he woke up, he was in a holding cell in the town of Arrah. His arms and feet were shackled, he was guarded by two soldiers, and he would be injected with depressants to inhibit his cognitive functions, including ether. The room had a small barred window, a pit toilet, a wafer-thin sleeping pad, and a single locked door. Though muffled, Rorik could make out a conversation between two men on the opposite side of the door. They were originally going to kill him, but they received orders to send him somewhere confidential; neither of them knows where, so they're waiting for instructions to arrive. The rest of it was too muffled to make out. 
+> 
+> A masked guard named 'V' entered the cell. He was going to be watching over Rorik until they were ready to relocate him. Rorik would be fed and given water twice a day. Additionally, each morning and evening his cell would be searched, and he'd be given the inhibitors. At the first sign of defiance, they'd take his blankets and clothes and beat him. This routine would repeat indefinitely. 
+> 
+> It couldn't be that long, could it?
+> 
+>  \- 9 months later -
+> 
+> V was a reclusive and opinionated man. He didn't want to speak with Rorik, and he didn't want to be in Arrah anymore. He had a family back in Torhild; it was tough being away from them for so long. Rorik had opened up about his wife, Eleanor, which softened V's disposition a little. V would occasionally speak about having old friends in the Republic he couldn't see anymore. He'd visited Sindri many times when he was a young man, meaning he and Rorik may have met each other at one point. Rorik wondered if he'd recognize him, but V refused to take off his mask. It's funny how your opinion of someone can change how you picture them. 
+> 
+> It'd been a horrible 9 months. The depressants had worsened his disposition and will to resist, making the whole experience that much more defeating. V slipped into his cell and placed a bowl of soup into his shackled hands. They'd received confidential orders on where to take Rorik. He was going to be moved in the morning. V's voice shook a little. V didn't know where Rorik was going to be taken, but he knew it was bad. 
+> 
+> Rorik couldn't sleep. He tossed and turned and eventually just stared up at the ceiling. He missed his friends, he missed his wife, and he missed cheese. He turned to face the door and heard it unlock. Rorik sat up, and his eyes widened. He shuffled over to the door, and to his shock, it cracked open. Was this a miracle? Peering out the door, he didn't see the guards anywhere. Maybe it *was* a miracle!
+> 
+> Rorik could feel his heart racing. His powers were still inhibited, but they'd be back by morning. He shuffled out of the building and saw two guards on patrol nearby. He crept across the narrow snowy path and into a wooden shack. He scoured the tools inside and found a hacksaw. Bracing it with his feet, he frantically ran the length of the blade back and forth across the chains binding his hands. After weakening them, he was able to wrap them around a post in the room and snap them apart. He grasped the saw and began to hack at the chains binding his legs. After some effort, they snapped apart too. He peered out the door and saw more guards coming his way. 
+> 
+> Rorik had a few options on where to go next. The east and west were blocked by a cradle of mountains. If he went north, he'd likely freeze to death in the tundra before he made it to the water or to another town. If he went south, he'd run into the woods, where he knew he could at least find food and make shelter. His training prepared him for situations exactly like these. He waited for a break in the guards' attention and barreled into the woods. 
+> 
+> \- Today -
+> 
+> Rorik has been living in the woods eating berries, wild fish, and stream water. Though in the Frigoshian capital, he'd found a small secluded grotto on the northern outskirts of Thallwell. He's been wandering the mountains, scavenging supplies, and slowly recovering his strength...
+
+Olaf didn't have much to say at first. I don't think he even knew where he was. They regathered and expressed their shock and confusion at his sudden appearance. He requested to rejoin the Wolves, and they accepted. Though, this is the single most critical point of their entire mission, so this could throw things off a little bit...
+
+### Chapter 20: Culture Shocked
+Everyone but Tinkle Winkler went to purchase a home from a local member of the gentry. He tried to haggle the price up, and ended up agreeing upon 200 gold per month. Using Lukas' money, they bought a decently large farm house in the southeast corner of Thallwell, nestled between three hills. There's a large front window, a door with a peephole and a lock, plenty of land, and rooms for each of them. They can see the road leading off into east Thallwell, and another house on a nearby hilltop. 
+
+After they bought their house, they all went on their own micro adventures, and would reconvene that evening.
+
+
+**Ron Bjornson**
+Ron walked west and smelled the most buttery, greasy, potent stench he'd ever smelled. It was coming from a local diner called Countee's. He strolled in, and the smell was out of this world. They were offering something called the Potbelly Sandwich, a disgusting concoction of cheese-stuffed onions, cheese-stuffed bread, cheese-stuffed meatballs, and cheese. The challenge was to eat it in 20 minutes, but you had to anyways because if you didn't it'd harden. 
+
+Immediately, Ron ordered the sandwich. To the shock and horror of the crowd, in a staggering 6 minutes, he consumed the entire sandwich. Some cheered him on, some heckled him. One old man told him that it'd never be an important or useful skill to have, and left, disgusted. Ron didn't eat the tomatoes, so he was technically disqualified and had to pay full price, but he still pretty much completed the challenge.
+
+After exiting the diner, Ron saw a kid being bullied and beaten up in an alleyway outside. They were making fun of him for being mentally disabled, and mocking his voice. He wasn't fighting back, and he already had a black eye. Ron told them to stop, but they didn't listen and weren't afraid of him. Ron paused, thought for a moment, lifted his hand, and blinded two of the bullies. They fell to the floor, screaming, and ran off.
+
+He helped the kid up, and asked what his name was. He introduced himself as Grayson Bordges. He can't read, write, or do math because of a developmental issue. He was trying to get food cause his dad Trey got mad at him and didn't let him eat dinner, and his mom Dierdre couldn't sneak food to him. He's been looking for his little brother Tommy, who got lost in the woods in West Thallwell / East New Durkheim a week ago. 
+
+Ron immediately connects the dots and realizes the "Tommy" they saw the head of in the forest earlier when they encountered the Wraith was probably the same Tommy that got lost in the woods. He decides that maybe he should keep that to himself, and let them have hope. Grayson gives him the map he made of the area, and it's terrible, but Ron appreciates it anyways. 
+
+Ron wonders what Tommy may have seen in the woods, so he decided to go over there himself...
+
+
+**Rorik Valgok**
+Rorik left the house and began heading to the fanciest bar he could find. Crossing the bridge into New Durkheim, he saw a bunch of kids looking at a picture and pointing into the river. Not wanting to get distracted, Rorik continued on into the city. He sat down in a beautiful Victorian style bar in the heights of the castle city of New Durkheim called "Palmer's." It was run by a woman named Laura. He spotted a man who appeared to be extra wealthy sitting at the bar, so he sat down next to him and introduced himself as "Borik." 
+
+From their conversation, Rorik got that the man was Lord Ham Ohlemacher. He oversaw a fourth of New Durkheim, but took a hands off, Laissez-faire approach to his leadership. He really valued spending time with his family, and playing golf. He was a tubbier fellow who was snacking on sweets he hid in his suit pockets. He didn't have any seriously important information to share, but he seemed like a cool dude. He told Rorik he'd remember the name "Borik," and invited him to play golf. 
+
+Dissatisfied, Rorik instead went back home, and then dead south into Leistungbuorg, to speak to some poor people. He entered "The Maple Inn." It was almost entirely empty. The tavernkeep, Lori Eklov, was tending to her books. In the corner, a man sat alone at a chessboard. He looked surprisingly well-kempt for someone in this area. He asked Rorik if he'd like to play. Rorik accepted, and sat down.
+
+The man's name was Coulton Hutching. He's a fencer and strategist who had a promising military career, but got sent home after he lost some fingers. He swears he could've been the best there was, and that he'd never lost a game. Well, he lost one game. Rorik asks if he's heard anything odd nearby, and so Coulton talked about the urban myth of the silver hammer. 
+
+> [!QUOTE] The Myth of the Silver Hammer
+>  There was a man who lived in New Durkheim right before the war started. He hated his brother who was a carpenter. Now the man was an ether user, so one day, he stole his brother's favorite silver hammer and messed with it to bring bad luck. But, when his brother used it, he ended up being even *more* lucky! So, the man was furious, so he tried again and again to make the hammer unlucky. But, every time, without fail, it made his brother even luckier. You see, he was so hateful towards his brother, that he'd actually made the hammer have the opposite effect on him. But the man, he didn't know that, he just thought it didn't work. So, he went and took the hammer for himself, hoping to use its luck for himself. He went to his brother's work site, grabbed the hammer, and hit a nail, but nothing happened! The man went home, and seven days later, he slipped on a puddle and broke his neck in the town square. The brother continued using the hammer until he died, but once it was passed on, people realized how dangerous it was and buried it somewhere in east Thallwell. Some believe it's still out there, and word is, anyone who uses it has something awful happen to them in exactly 7 days.
+
+Rorik laughed at the story, but it wasn't what he was looking for. They continued the game, and Rorik was losing pretty badly. Offhandedly, Rorik asked how he lost a game. Coulton said that a few years back, a man entered the Maple Inn who was doing something illegal. They called it dissention, but he wasn't sure what it was specifically. Anyways, a man with slicked back hair from the secret police showed up with 10 men to catch the guy. The man found him instantly, and his men drugged him and took him into their coach. The man saw Coulton sitting at the table, and sat down. He played perfectly, and it was like he could see his moves before he made them. The whole time this was going on, he was picking at him, asking him derailing questions, and making him feel uneasy. He destroyed him at chess, made him feel sick to his stomach, and left with the unconscious body of the man he'd captured. It was nauseating, but Coulton thought it was a good thing that a man like that was in charge of a service that important. Rorik lost the game, stood up, and left...
+
+
+**Iona Kunetzova**
+Iona went into the town square behind Ron, and bumped into a woman named Rosie. She apologized, stood up, and briskly walked away. Iona noticed that she'd dropped Anti-Atka Literature. It talked about how pure Frigoshian values shouldn't be muddied by blood, and how freedom doesn't demand murder of their brothers and sisters. It felt handmade. 
+
+Iona considered following her, but thought it'd best not to intervene. He walked northwest, nearing the bridge to New Durkheim. Then, he saw a bunch of kids looking at a picture and pointing into the river. He asked them what they were looking at, and they showed him the picture. It was a family photo, but in the background you could see a faint orange light coming from a cave. It was gone now, but there's a cave under the river. 
+
+All the kids are in matching khaki outfits, except one, who's got a small blue suit on. He's a chubbier German boy with cowlicked blond hair, big red cheeks, and a red button nose. He's ordering around the other kids like soldiers. He introduced himself as Lee Lemberson.
+
+Iona was intrigued. He parted the river and walks into the cave. Lee followed close behind. He told Iona to check it out and report back. Iona was going to anyways so was confused why Lee was giving *him* orders. He climbed down, made himself an air bubble, and entered the cave. 
+
+He had to climb down quite a ways before he found anything. It must've been about 50ft down that he found a passage into a large chamber. There was an unfathomably deep, perfectly circular, stone brick pit in the center of the room. It was about 20ft across, and you couldn't see the bottom of it. 
+
+Iona floated down a little bit, and saw a dim red light at the very very bottom, but it was so far away he couldn't make out any details. To be visible at this distance, it must've been incredibly bright. Iona felt Deja Vu for some reason, and got creeped out. He decided that investigating this may be better with the rest of the party. He resurfaced after about 30 minutes, and Lee and his group were gone. Confused and intrigued, he started walking back towards the house. 
+
+While in town, he heard a woman yelling and pleading for help. He looked around and followed the noise. It was Rosie! She was being dragged into a black coach by a group of men in black suits, with black gloves, and black hats. No one was paying any attention to it. Iona felt horrible, but he couldn't risk blowing his cover by intervening. So, he left, and looked around town for an hour or so...
+
+
+**Lukas Havran**
+Lukas left the house late. He'd been working on trying to locate the Dragon Program, but needed to go out an investigate. He walked into town, and saw a large crowd forming. Some kind of demonstration was happening on stage. There was the leader of the secret police and some of his associates on stage, with Lord Dalon of Leistungbourg. There are two men and two women in fetters, stripped down to their underwear. They look like they've been beaten. One of them, later identified at Caesar, is crying quietly. Iona wanders into town and recognizes one of the women as Rosie. He chooses not to do anything, not wanting to risk their mission. 
+
+Lukas is horrified. He catches the end of Lord Dalon's speech, "...if your arm is rotting, you must remove it, lest it spreads to infect you whole. Every piece of Frigoshian society functions like an organ in a body, and today, we must act as the immune system. As apprehended by Magnus Schulz of the Frigoshian secret police, we have a number of parasites to judge here today." He then lists the judgements:
+
+> [!Failure] ROSIE CORDEL, 29
+> 2 Counts of Grand Sedition
+> 15 Counts of Treason
+> 1 Count of Disturbing the Peace
+> 
+> SENTENCE: Death by hanging
+
+> [!Failure] Mory Zurawski, 26
+> Captured Republic Squad Leader
+> 
+> SENTENCE: Death by hanging
+
+> [!Failure] Caesar Zurawski, 23
+> Captured Republic Soldier
+> 
+> SENTENCE: Slavery to Lord Dalon
+
+> [!Failure] Lensi Siegler, 56
+> 1 Count of Communication with Enemy Foreign Parties
+> 1 Count of Possession of Contraband Materials
+> 
+> SENTENCE: Slavery to Lord Dalon
+
+He kicked Rosie and made her stand. She was trying to keep calm and die with honor, but was still shaking and crying. She stepped onto the stool as they placed her head into the rope. Lukas couldn't just let her die. In a snap decision, and to Iona's horror, he teleported onto the stage, grabbed Rosie, and teleported as far away as he could. Iona watched as Magnus signaled to his men and had them leave the stage to begin searching for Rosie. Mory was next to be executed. He keeps apologizing to Caesar, and then was hung and killed. Caesar screamed and swore vengeance on Lord Dalon, who smacked him in the mouth and had him and Lensi taken away.
+
+Lukas took Rosie into an alley to calm her down and explain.
+
+
+**Old Man Olaf**
+XENOBIOLOGY
+- Ron joins
+- Olaf gets potions (especially turtle ones)
+- Met with 
+
+**Tinkle Winkler**
+Tinkle Winkler bought a +1 handcrafted rifle called the Komodo 3000. It's still not as nice as the Republic stuff. He then returned home to continue planning for the future weeks here. He was then caught off guard by an unexpected knock at the front door. 
+
+WELCOME WAGON
+- Argument with Jaymin after he calls Tinkle Winkler retarded and calls them homosexuals
+- Ron Bjornson
+- Rorik Valgok
+- Iona Kunetzova (says hi briefly and goes to his room)
+- Lukas Havran (Uses invisibility on Rosie and hides her behind his back and tries to go to his room)
+- Old Man Olaf (goes last, enters through back door)
+- Tinkle Winkler makes chips
+- Everyone goes home
+
+
+
+
+### Chapter 21: Home Invasion Welcome Wagon
+Rorik steps outside to think about his deceased wife, and sees his neighbors dancing through the window.
+He appreciates the moment for a second.
+Everyone talks to Rosie for a moment
+
+They hear the Wraith
+Ron uses Scrying and... crap, he's right outside
+Someone knocks on the door, it's Jaymin from earlier
+He wants to apologize
+They try to send him away and he only does when he sees them all armed to the teeth.
+Ron and Tinkle Winkler see the Wraith behead Jaymin and begin moving towards the house.
+Tinkle Winkler runs from the window back downstairs.
+They try explaining the situation to Rosie, but she isn't afraid at all.
+Apparently, the Wraith is a protector here.
+
+They talk Rosie down from going outside
+The Wraith enters the upstairs bedroom, and does something in the darkness that Ron can't see with scrying
+Then, he leaves
+
+They go upstairs, and inside is a single note
+"God's Holy Volition in 3 Days"
+

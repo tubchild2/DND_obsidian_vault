@@ -1,28 +1,25 @@
 Monday
 
 Tuesday
+- ABCD
+	- Call 1pm
 
 Wednesday
+- Service
 - SOC
+	- Submit Selected Topics!
 	- Class 6pm
-	- Chapter 18
-- TTRPG
-	- Jayden's One-Shot Blitz
 
 Thursday
-- TTRPG
-	- Jayden's One-Shot Blitz
-- Visit
 
 Friday
-- Visit
+- Pioneer Meeting
+	- Parking
 
 Saturday
-- Visit
+- Assembly
+	- Parking
 
 Sunday
-- Visit
-
-
 
 https://c418.bandcamp.com/album/seven-years-of-server-data

@@ -69,7 +69,7 @@ Louie Hyrkas
 
 **PERRY PUB**
 Desmond Bratt
-- `Phlegmatic`, `pugnacious`, `guieless` and logical
+- `Phlegmatic`, `pugnacious`, `guileless` and logical
 - Not easily impressed or excited, quick to argue, honest, and thinks practically
 - Has had some crap go down in his sketchy pub and wants to keep things direct
 

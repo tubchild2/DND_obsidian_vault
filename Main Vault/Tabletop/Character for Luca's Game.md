@@ -85,35 +85,75 @@ thatkitchendrawer@gmail.com
 
 
 ### Character
-
 Fundamentals
-- Name: First and Last
-	- Arcohaem reference!
-- Age: 10-15
-- Place of Birth: City
+- Name: Michael "Mikey" McNeil
+- Age: 14
+- Place of Birth: Kanto
 - Favorite 6 Pokemon
-- Favorite Color: (hex preferred)
+	1. 
+- Favorite Color: \#2e059e
 
 Personality
 - Traits: positive-neutral things
+	- Pedantic (detail oriented)
+	- Amiable (friendly and pleasant)
+	- Instinctive (impromptu/spontaneous)
 - Flaws / Fears: make it interesting!
+	- Irascible (prone to irritable outbursts)
+	- Venal (open to bribery)
+	- Extremely long-winded about uninteresting stories
+	- Shockingly short-winded about shocking and good stories
+	- White bread
+	- Catchphrases
+		- "Catchphrase"
+		- "I'm in the market"
+		- "I'm giving you ebola"
+		- "Heck darn"
+		- "I love IMDB"
+		- "Hitler had some good ideas"
+		- "Y'all ever try an ice sandwich"
 - Bodily Features: skin tone, hair color, eye color, etc.
+	- White
+	- Straight brown hair
+	- Green eyes
+	- 6'4"
+	- 180lbs
 - Voice Claims: claim a character from media as long as you can post a video or audio file
+	- Mason
 - Clothing / Outfits: Warm and mild weather and cold weather outfits.
+	- Green Jacket
+	- Tan pants
+	- Large backpack w/ bedroll and lantern
+	- He carries multiple books and journals. 
 - Goal / Objective: what do they want and why? Make it something you'd actually be proud to complete if you were in this place for real. 
-- Favorites: foods, etc.
+	- Complete his bimonthly deliveries
+	- Be a chill guy who low key doesn't give a frick
+- Favorites:
+	- Oranges
+	- Project Hail Mary
+	- Minecraft
+	- Bob Marley
+	- *In the market* for hobbies and interests
 
-Bio / Backstory
-- Backstory with a backstory to give your character a little extra
+
+**Bio / Backstory**
+2 years ago, on his 13th birthday, he went exploring in the woods near his house in the Kanto region. He got lost and it was getting late, and he couldn't see the lights from his house anymore. He started running blindly around trees and ran face first into a man who was standing behind an oak tree. 
+
+The man talked very quickly and was hard to follow. He asked a bunch of questions, told him how to leave the woods, and waited for Lenny to leave. A few days later, he got an email from someone using the initials "*HMS*".  The man (?) said he heard about Lenny through a "friend of a friend," and that he'd pay him 1.6 million Pokedollars to work as his delivery boy. At the first of each month, he'd pick up the "parts," and if he delivered them by the end of the month, he'd get the full payment. If he didn't make a delivery, the contract would end.
+
+Lenny went to the pickup location and found a bag with a collection of solid black shapes. Lenny messed around with them for awhile, and they didn't seem to do anything or serve any purpose. The first delivery was in Kanto, so he figured he might as well check it out. He had to drop the bag off at a train station. He contemplated whether he should make the delivery at all, and whether he should tell his parents. He decided to do it anyways, but cautiously. He dropped it off, ran away, and waited at his computer. 2 hours later, he got a check for 1.6 million Pokedollars. He cashed it, talked to his parents about it, and fully took the job. He's made 24 deliveries on time all over the world, meaning he has a net worth of 38.4 million Pokedollars. 
+
+He's been buying and selling equipment for people and Pokemon. Now, he makes deliveries twice a month. He stocks and sells medical equipment, chemicals, and other utility items. He's a decent scout and explorer. To this day, his boss still never reveals any information about his identity or "parts." He picks up sketchy bags in sketchy places to deliver them to sketchy people at sketchy time to get his sketchy money. The only messages he gets from his boss are through email, and they say the same things over and over in different ways and spams non-sequiturs. 
 
 
-He's an artisan and delivery boy. He sells mostly medical equipment and chemicals. He's knowledgeable about chemistry. As a merchant, he'd work well as a scout and have decent investigation, insight, and perception. I like to think he makes crude maps everywhere he goes in his journal and takes thorough notes on potential customers. He carries a large backpack and has multiple books and journals. 
 
-He's in Ilese on business. His boss won't reveal any information about who he is or what he's selling, and all the "goods" appear to be useless black shapes. He has to meet sketchy people in sketchy places at sketchy times to deliver them, but he gets paid a ton for it. His boss only communicates email, and has an incredibly distinct manner of speaking: he says the same things over and over and spams non-sequiturs. 
 
-When he was 13, he went exploring in the woods by his house. He couldn't see the lights anymore and it was getting dark, so he got scared and started screaming for help. He met a mysterious man who asked him very personal questions that implied he already knew who he was. He told him how to get out of the woods, and told him he'd be in touch. The next day, he got his first check and email from the employer, who claimed he was informed about Olan through a friend of a friend. Olan was concerned, but the check was more than his dad made so he accepted and started delivering the employer's stuff. After a few months, he finished studying for his medical degree and began helping and selling equipment for people and animals. 
+---
+He's an artisan and delivery boy. He sells mostly medical equipment and chemicals. He's knowledgeable about chemistry. As a merchant, he'd work well as a scout and have decent investigation, insight, and perception. I like to think he makes crude maps everywhere he goes in his journal and takes thorough notes on potential customers. 
 
 He's a good hearted kid. Only about 15. He's not really a trainer, but he is knowledgeable about Pokémon from a purely medical standpoint. 
+
+
 
 **IMPLEMENTATION**
 Not sure how this is going to work, but I was thinking he could be good with intelligence and wisdom stuff like investigation, perception, history, medicine, etc. 

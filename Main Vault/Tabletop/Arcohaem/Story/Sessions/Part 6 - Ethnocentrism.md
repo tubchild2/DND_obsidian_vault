@@ -131,6 +131,10 @@ Before they leave...
 	- Amalgamma is being relocated currently.
 	- This is the final day the program actually existed in Torhild. 
 
+**CHANGES**
+- Amalgamma is almost entirely disassembled, so the light will be there (faintly), but not the noises.
+- Maybe some explosion noises
+
 
 
 ---
@@ -158,7 +162,7 @@ Before they leave...
 - Chatting
 	- *Encourage them to come up with their cover story*
 	- Learn about the recent tax hikes
-	- Wraith's cultural perception is different here
+	- The Wraith's cultural perception is different here
 	- One neighbor says something offensive and leaves in a huff
 		- Jaymin asks why a bunch of adult men are living together and if they have families. He calls them homosexuals or something
 		- He picks a fight about literally anything he can and shares his opinions
@@ -171,12 +175,8 @@ Before they leave...
 	- Asks what about skills, jobs, hobbies
 	- Reinforces gender roles
 
-BENTLEY GOT POTIONS
-
 **A Butterfly's Wings pt. 2**
-
-	PLAY: NOTHING
-
+	`PLAY: NOTHING`
 Later, in public...
 - They see a big crowd in town.
 - There's a bunch of people on stage with Lord Dalon of Leistungbourg. 
@@ -199,7 +199,7 @@ Later, in public...
 		- Make sure that they get that even being associated with them is dangerous
 		- Those people they spoke to at the welcome wagon are now screwed if they find out who they are
 	- Thank you all for attending. 
-- Lensi and Caesar are escorted off stage and into another black coach. (sold to Lord Dalon of Leistungbourg)
+- Lensi and Caesar are escorted off stage and into another black coach. (sold to Lord Dalon of [[Leistungbourg]])
 - The crowd disperses. Some are sad, some are looking to each other for approval, and some are cheering. 
 - The secret police exist and you do NOT want to fight them. Make sure they understand that. They're led by Magnus. 
 

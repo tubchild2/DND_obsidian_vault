@@ -1,17 +1,22 @@
-
 **Landon**
-- Fancy Chess Set
+- LA Beast Cameo
 
 **Skyler**
+- Lynyrd Skynyrd Tickets
+- Box Set of LOTR
+- Cash
+- https://www.youtube.com/shorts/PRbtshXN92Q
+	- Autographed photo of Shoenice
 
 **Chanelle**
 
 **Asher**
 
 **Hunter**
-- Peins
+- Signed Rock n' Roll Space Patrol DVD
+- Random gag gifts
+- Cash
 
 **Mason**
 
 **Dark Aiden**
-- Gay stuff for men who are gay

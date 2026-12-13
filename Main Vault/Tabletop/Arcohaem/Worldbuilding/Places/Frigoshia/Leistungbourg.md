@@ -19,11 +19,21 @@ Library
 
 **Vetle Ritva's House**
 He's a chill guy who believes in the Frigoshian cause. However, he doesn't agree with all the killing. If Frigoshian culture is about being valuable to society, there has to be a way to stop the industrialization without killing so many innocent people. 
+
+Family
+- Cecelia (wife)
+- Lola (baby daughter)
+
+He tells them to leave because they're definitely going to be being followed.
+He's very afraid of the secret police. If he doesn't report them he's going to get killed.
+If they refuse he looks around and invites them in.
+
 He recognizes Rorik but won't say it.
+
 He'll ask them about what they're doing. 
 - He'll offhandedly ask them about those bunkers
 - See, none of them were on their maps. He had an older map and it was supposed to just be a cavern pass, but it was definitely Frigoshian, and it was like pretty old and abandoned. 
-- No one else knows about those bunkers, except for one guy who he mentioned it to. He'd heard of them when he was guarding Lord Contos' castle. He was talking to someone about it. (TEASE THE TRAPPER)
+- No one else knows about those bunkers, so who made them?
 
 **Clothing and Luxury**
 - Weavers

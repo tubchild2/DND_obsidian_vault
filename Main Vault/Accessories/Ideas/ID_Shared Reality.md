@@ -23,16 +23,24 @@
 1. The Sleeper. Whatever unknowable being is perpetuating the dream that gives existence form and continuity. 
 2. Primordials. Abstract beings representing the collective belief and acknowledgement of primeval natural constants, such as good and evil, colors, space, and time. They can be people, monsters, animals, places, objects, etc. They may not even know they exist. 
 3. Celestials. Beings created by Primordials to enforce their will and perpetuate their concepts. Powerful enough to destroy entire realms. 
-4. Deities. Manifest entities produced and empowered by the collective beliefs of a number of people in a given religion. They often oversee or come bundled with realms. 
-5. Manifest Entities. Creatures or people created or empowered by the collective beliefs of a number of people inside of the realm they spawned in. 
-6. Aberrational Observers. Observers who have violated their own understanding of reality to give themselves a fluid perception of belief. They can will things into existence, but are insane. 
-7. Observers. Entities that create, perpetuate, and destroy the concepts that give the universe form. They can come from anywhere and go on to do anything if they believe they can. The foundation of everything else. 
+4. Celestial Servants. Beings created by Celestials to enforce their will. Immensely powerful, but can't wipe out entire realms. Planets, maybe!
+5. Deities. Manifest entities produced and empowered by the collective beliefs of a number of people in a given religion. They often oversee or come bundled with realms. 
+6. Manifest Entities. Creatures or people created or empowered by the collective beliefs of a number of people inside of the realm they spawned in. 
+7. Aberrational Observers. Observers who have violated their own understanding of reality to give themselves a fluid perception of belief. They can will things into existence, but are insane. If they get too aware, they can Spacebaby and ascend into Dreamspace. 
+8. Observers. Entities that create, perpetuate, and destroy the concepts that give the universe form. They can come from anywhere and go on to do anything if they believe they can. The foundation of everything else. 
 
 
 **DA WORLD**
 The way I see it, it's a lot like Adventure Time. All manner of flora and fauna and science and magic and religion can all coexist and are equally true. Each region has its own set of phenomena and unique traits. There are tons and tons of powerful artifacts, monsters, aliens, dimensions, and histories to find. If you can imagine it, it probably exists. 
 
 History is what is accepted as having happened. The minor details might be different or have been forgotten, but something else always fills in those blanks. Almost everything is documented and was preserved. 
+
+Alternate dimensions do exist, but they don't branch on *every* decision; that's lame. They need a strong reason to be willed into existence. 
+- The Universe. The primary world that existed from the beginning.
+- Parallels. Universes similar to the universe, but that were created by very powerful forces at key points in time. 
+- Realms. Unlike the universe, these are often centered around a single thing, like a religious place, a cosmic function, a deity, a celestial, a primordial, etc.
+- Dreamspace. The emptiness beyond all where most Primordials and ascendant beings reside. Beings with true awareness can see the observers, the multiverse, and the cosmic forces acting on one another. 
+- The Lid. The domain of the sleeper. It exists at the top of Dreamspace, and can only be accessed if *he* lets you in.
 
 
 **FORCES OF POWER**
@@ -56,3 +64,7 @@ History is what is accepted as having happened. The minor details might be diffe
 - Mental Health
 - Labelling Theory
 - Social Deviance
+
+
+**Da Confusing Nature of Shared Reality**
+Two things that are fundamentally contradictory are equally true, cause and effect is true but nonlinear meaning that future effects can alter past causes that led to their existence, all religions' explanations for existence happened and are true, nothing is ever real and no one is ever anywhere, and somehow, none of it will ever come up at any point in a plot centered around this. All of this is to say that some things work just because they do, and that's great, actually. 

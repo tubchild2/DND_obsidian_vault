@@ -4,12 +4,6 @@
 	A violation of established contextual, cultural, or social norms. 
 	Whether folkways, mores, or codified law. 
 
-**Conformist**
-	
-
-**Nonconformist**
-	
-
 **Celebrations of Life**
 	Some cultures use funerals to honor the lives of the deceased rather than wallowing in somberness. 
 

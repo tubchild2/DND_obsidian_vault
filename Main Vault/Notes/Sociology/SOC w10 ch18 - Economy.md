@@ -27,6 +27,7 @@
 ###### Early Economies
 **Wild Cereals**
 	Other term for edible grains and grasses
+	Not Trix
 
 **Hunter Gatherer**
 	Didn't have an economy. Families just moved from place to place looking for sustenance. 
@@ -141,12 +142,13 @@
 	Individuals and cooperative groups exchange products with one another on the basis of mutually satisfactory contracts.
 
 **Convergence Theory**
+	**THIS CONFUSES ME**
 	Argues that as a country's economy grows, its societal organization changes to become more like that of an industrialized society.
 	People move from job to job and conditions improve and opportunities arise.
 	Supporters point to Germany, France, and Japan in the 1960s and 1970s, and how they converged with countries with developed economies and are now considered developed economies themselves. 
-	**THIS CONFUSES ME**
 	Developing countries need to be able to attract inexpensive capital to invest in new businesses and improve traditionally low productivity. They need new international markets for buying the goods. If they lack that, then their economies can't catch up. 
 	Some technology in new countries can be implemented much faster since they don't have to go through all the same stages of invention and development older countries did. Telephone systems are a lot easier to establish now than they were 100 years ago. 
+????????
 
 
 ###### Theoretical Perspectives

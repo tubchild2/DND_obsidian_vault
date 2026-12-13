@@ -84,9 +84,9 @@ The PCs progress from nothing and defeat a rising evil force through determinati
 
 **THEMES**
 The story is fundamentally about belief in oneself, but from a sociological perspective. This entire world is powered by the beliefs of many, and here beliefs become fact.
-	1. How easily beliefs can be influences by agents of socialization, labels, propaganda, and context. 
-	2. How beliefs are self-fulfilling prophecies, and affect our sense of self
-	3. How much control we have over our beliefs
+	1. How easily beliefs can be influenced by agents of socialization, labels, propaganda, and context. 
+	2. How beliefs are self-fulfilling prophecies, and affect our sense of self.
+	3. How much control we have over our beliefs, and over the world around us.
 
 **PLOT**
 - Inciting Incident
@@ -150,10 +150,11 @@ The story is fundamentally about belief in oneself, but from a sociological pers
 	- Meta. I want a bunch of 4th wall breaking characters and interactions. I want the players to be immersed in the world and characters by communicating with and involving them directly and showing that the world is more intelligent than before. I want to pose the threat to them in the real world as well. 
 	- Weird! I like how Earthbound, Adventure Time, and Regular Show don't stray from weird ideas just because they aren't grounded and realistic. Being grounded and realistic isn't fun! I want some weird stuff in there to prevent it from feeling formulaic, like with Arcohaem (and actually Serendipita as a whole).
 - VISUAL IDENTITY
-	- I was originally going to do a post apocalyptic wild west, but I like this current idea way more than whatever I was planning there. This is very original to me and I like it because it combines Adventure Time with Sociology and Earthbound. It also has a really nice theme that the world, narrative, and gameplay all connect with. 
+	- I was originally going to do a post apocalyptic wild west, but I like this current idea way more than whatever I w has planning there. This is very original to me and I like it because it combines Adventure Time with Sociology and Earthbound. It alsoas a really nice theme that the world, narrative, and gameplay all connect with. 
 	- It should be more serious than Adventure Time, absolutely. I don't want candy people
 	- It should be more silly and colorful than Arcohaem. I want whimsy.
 	- I could take elements of the Wild West. Like the adventure and bounty hunting and outlaws, but apply it to a world with lots of whimsy and color. 
+	- Luca described it as "High Western," like High Fantasy. All of the crazy stuff exists, but it's been a few centuries and trains and guns exist.
 - TECHNOLOGY
 	- Early mid industrialization
 	- Kind of a stain on the fun loving world

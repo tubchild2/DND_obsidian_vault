@@ -79,5 +79,6 @@ He gets away for a moment and makes a call with some archaic device.
 
 Once they're close he alerts some constables, which pushes the party to disengage. 
 He starts speaking to them about something unrelated...
+- He saw some people passing something in an alley and it looked illegal
 He's escorted out of the building by some constables and grunts.
 He won this time, but they know what his face looks like. 
