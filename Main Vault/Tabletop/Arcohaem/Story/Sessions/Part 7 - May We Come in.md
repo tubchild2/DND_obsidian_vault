@@ -25,9 +25,11 @@ Prep
 	- Tinkle WInkler is down.
 - Corkboard and plan for the day
 	- Last time you had a bit of trouble with your cover story with the neighbors. Have any of you put any thought into what you might say if someone asks?
+		- Coworkers from Delapagos. Spice dealers. 
 	- A chain is only as strong as its weakest link
 	- Make sure they know what their cover story is!
 	- Make sure they know where they put everything
+		- Corkboard under Iona's bed
 - Message from Kezlov
 	- "Hey kid! It's been a long time. I reached out to Senator Finn a few months ago and I finally got a chance to send you a message. I want to know how you're doing! I wish we could talk like we used to again. As for what's been new with me: I haven't really touched your room, but I did find a bat in there a few weeks ago! I tore out that old stump in the backyard and am working on a little dining area for if we have guests over sometime. I started painting again, and I might ask Eileen out from the bagel shop on 5th! I don't know if you remember her, but she gave you a free sandwich when you'd just moved in. Well, I'm running out of space here, but I miss ya, and I'm wondering when you're gonna be able to come home again. Stay safe,  stay strong, and stay away from the vodka! - Kezlov"
 
@@ -43,6 +45,7 @@ Prep
 	- The room was lined with stone bricks, but it's almost entirely collapsed. The pipes from the reactor lead into the walls but are destroyed. They're covered in a strange pale scaley growth. There's a door that's mostly in tact. 
 	- The door leads to a hallway. The room you were just in is labeled, "Electrolysis." There are two more doors, one is labeled, "Exit Respirator," and the other "Purification." They're both collapsed, *but* there are clumps of watery flesh meat pinched between the doors, and some strange flooded paintings in the corner.
 		- Paintings. It shows King Atka, and the man who tried to blow you up in the mountain. The major difference being, he isn't wearing his helmet here. It's unlabeled, but you now know what the Trapper looks like: he's a bald man with pale white skin and thin blond eyebrows.  
+			- Ron got a cut out of the Trapper's face
 		- Watery flesh meat. It's extremely tough to remove. You aren't sure what it's made of but it's thick and tough.
 
 
@@ -100,6 +103,7 @@ More about the people they meet and their stories.
 - Dacey doesn't know where he went. He just left in the middle of the night and never came home.
 - Leonard and Meredith are being comforted by the constable.
 - (There's a huge blood stain on the road where he died, but his body is gone.)
+	- Iona takes all the blood
 
 **People Watching** 3
 - While in crowds, roll ***one*** perception check -- DC23
@@ -113,6 +117,7 @@ More about the people they meet and their stories.
 (If they go to check on Rosie)
 - Rosie asks if someone could go to her apartment and check on her dog.
 	- He hasn't been let out in a few days and he's probably hungry
+	- Ron got Rosie's key
 - She asks if she can stay with them again cause there isn't much food here besides cursed pit plants and potions, and the messed up dog that speaks is freaking her out. She doesn't feel safe by herself.
 - *Maybe they should move her because they don't know if this place is safe anymore*
 
@@ -143,7 +148,9 @@ More about the people they meet and their stories.
 	- If he goes
 		- He completely dodges the interrogation
 		- He finds the bottom half of the note from Arrah.
-			- "Tommy shouldn't play in the woods... *but you can*."
+			- "Tommy shouldn't play in the woods... *but you can, friend.*"
+			- "Wait here for an hour, and you will earn egress."
+				- The walk there and back should take like an hour.
 		- It proves the Wraith can be trustworthy.
 	- If he doesn't go
 		- He gets another message. "Wrong. Wrong. Wrong. Your gift is gone, and you were wrong."
@@ -224,6 +231,7 @@ Some of the men circle around the house, and the rest follow him inside. You hea
 
 *What do you do?*
 
+Spots the Turtle gym
 
 
 **Threatening Them**

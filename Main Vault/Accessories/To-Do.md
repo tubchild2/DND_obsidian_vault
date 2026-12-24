@@ -1,3 +1,12 @@
+### Session 8 and the Playtest
+**The Playtest**
+- Make the master catalogue; a giant binder of notes on species, classes, backgrounds, and items. 
+
+**Session 8**
+- Figure out what the Wraith gon' do
+
+
+
 ### Session 7
 **Post-Session**
 - Write Recap

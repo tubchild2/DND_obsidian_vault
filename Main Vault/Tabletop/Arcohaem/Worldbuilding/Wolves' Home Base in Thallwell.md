@@ -26,6 +26,7 @@ Ron's Room
 Iona's Room
 - A small totem of a mouse on a motorcycle is stored under his bed.
 - There's a pendant of mystic water in his clothes. 
+- Framed Golb note
 
 Rorik's Room
 - He has no belongings other than his wife's urn, which he supposedly stored in a pocket dimension. He spent weeks putting it in there, and it takes a day to retrieve it. He really isn't supposed to even be able to do that, but he wants to know it's safe.
@@ -41,3 +42,6 @@ Lukas' Room
 Tinkle Winkler's Room
 - Bags of chips
 - Handcrafted Winkler Nation merch
+	- Beer coaster
+	- T-Shirt
+	- Doorknob

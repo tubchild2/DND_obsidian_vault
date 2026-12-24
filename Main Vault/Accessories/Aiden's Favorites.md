@@ -67,20 +67,21 @@ Ranking
 ### Characters
 Rankings
 1. Peter Parker
-2. Samwise Gamgee
-3. Prince Zuko
-4. Anakin Skywalker
-5. Lalo Salamanca
-6. Nathan Drake
-7. The Doctor
-8. Saul Goodman
-9. GLaDOS
-10. Steve Harrington
-11. Johnny Lawrence
-12. Bill Cipher
-13. Forrest Gump
-14. Phillip J. Fry
-15. Charlie Kelly
+2. Ferris Bueller
+3. Samwise Gamgee
+4. Prince Zuko
+5. Anakin Skywalker
+6. Lalo Salamanca
+7. Nathan Drake
+8. The Doctor
+9. Saul Goodman
+10. GLaDOS
+11. Steve Harrington
+12. Johnny Lawrence
+13. Bill Cipher
+14. Forrest Gump
+15. Phillip J. Fry
+16. Charlie Kelly
 
 
 ### Musicians
@@ -139,3 +140,10 @@ Ranking
 2. Reeses Puffs
 3. Cocoa Puffs
 4. Apple Jacks
+
+### Bible Books
+1. Ecclesiastes
+2. Mathew
+3. Jonah
+4. Proverbs
+5. Job

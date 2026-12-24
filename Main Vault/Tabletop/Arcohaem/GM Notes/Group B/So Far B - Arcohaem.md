@@ -930,3 +930,124 @@ Then, he leaves
 They go upstairs, and inside is a single note
 "God's Holy Volition in 3 Days"
 
+
+# Part 7 - May We Come In?
+### Chapter 22: The Dive
+They head back to the pit by Ernie Bonnel's hut to investigate as a group. 
+Rorik used polymorph to turn Ron into an octopus, and it allowed him to dive over a mile down into the perfectly circular pit. It took 17.6 minutes of constant diving to reach the bottom.
+
+At the bottom was a grate. Squeezing past it, Ron found himself in some kind of reactor with a bunch of metal diodes and two small output pipes. The collapsing rocks smashed it open, leading into a stone brick room. The pipes from the reactor fed into the wall but are destroyed. They're covered in a strange pale scaley flesh that's pinched between the rocks. There's a door that's mostly intact.
+
+The door led into a hallway. The room Ron was just in was labeled, "Electrolysis." There were two more doors, one labeled, "Exit Respirator," and the other "Purification." Both were collapsed, but there were more clumps of water flesh meat pinched between the doors, and a flooded painting in the corner. 
+
+Ron managed to tear a piece of the flesh off, and he examined the painting. It showed King Atka alongside the man who tried to blow them up in the mountain. However, he isn't wearing his helmet, so they know he's a pale bald man with blonde eyebrows. Ron tore out the piece of the painting showing his face, and then returned to the surface.
+
+While Ron was in the pit, Iona received a forwarded communication from Kezlov!
+
+> [!QUOTE] Kezlov
+> "Hey kid! It's been a long time. I reached out to Senator Finn a few months ago and I finally got a chance to send you a message. I want to know how you're doing! I wish we could talk like we used to again. As for what's been new with me: I haven't really touched your room, but I did find a bat in there a few weeks ago! I tore out that old stump in the backyard and am working on a little dining area for if we have guests over sometime. I started painting again, and I might ask Eileen out from the bagel shop on 5th! I don't know if you remember her, but she gave you a free sandwich when you'd just moved in. Well, I'm running out of space here, but I miss ya, and I'm wondering when you're gonna be able to come home again. Stay safe,  stay strong, and stay away from the vodka!"
+
+Iona felt incredibly homesick. He was put into the military without his permission, and only stayed because it felt like family. But recently, people have been showing their true colors. Lukas wasn't acting like he once was, and everyone is being rash, selfish, and kind of evil in his eyes. He feels lied to, and wants to reunite with Kezlov again. 
+
+Everyone is in some regard starting to question the Republic and feel confused about Frigoshia. 
+- Iona doesn't care about the war anymore, he knows what he's doing is wrong, and he wants to go home.
+- Lukas believes the Republic is widely good, and that Frigoshia is widely bad. 
+- Ron is starting to hate both, but still prefers the Republic. He questions his morality at this point. 
+- Rorik hates Frigoshia with a passion, and is suspicious of the Republic, but still mostly trusts them. 
+- Tinkle Winkler thinks that some Frigoshians can be good (like the ones who liked his chips). So, he's mixed.
+- Olaf absolutely loves Frigoshia because he can kill, torture, and rob them without consequence. He's suspicious of the Republic though.
+
+### Chapter 23: Xenocentrism
+Ron returned to normal and went into Ernie's hut to speak with Rosie. Rosie had a horrible night because Ernie's freakish mutant dog kept speaking to her in the night and she didn't even know there was a dog in the first place. She asked Ron to check on her dog at her apartment, and Ron suggested that they could all just live at their house in Thallwell since it's larger and nicer. Rosie accepted. 
+
+On their way back to their house, they saw the constable up the road speaking with the Kaggles. Jaymin never came home, and he didn't tell anyone why he left. So, he just vanished. Rorik, Olaf, and Iona find the bloody pile of meat where Jaymin was attacked. The trail led off into the brush until it ended at the top of the hill. His body was missing. 
+
+Lukas and Ron attempted to comfort Leonard and Meredith Kaggle, but Lukas aroused suspicion in the constable. He asked him if he saw anything, and Lukas explained that he saw the silhouette of Jaymin walking by last night, but that he never stopped by. The constable noted it. Ron did not like that he said anything. 
+
+Lukas went into town, and there he saw a kid with a black eye crying by his destroyed lemonade stand. Apparently, him and a bunch of other kids formed a lemonade stand company to try and make money to get food for their parents after the tax hike. Little Timmy largely funded it with his allowance, and he's in charge. Then, Lee Lemberson in Leistungbourg ripped off their idea, and started attacking them in order to get money to buy toys. Lukas was no happy that they hit the kid, so he went and spoke with Little Timmy. They made a deal to go confront Lee, and so they travelled down to Leistungbourg and had it out. Lee did not want to cooperate, but Lukas scared him into compliance, and got the money back for Little Timmy. Lukas tried inviting Little Timmy over for dinner, but everyone said no. So, Timmy instead invited them over for dinner to thank them the following day. Ron and Lukas agreed to go. 
+
+Everyone in the party didn't notice something like 13 times. I'm sure it wasn't important, though!
+
+While at the house, Olaf started talking with his newly sentient turtle, "Son." He spoke in small phrases with broken English, and had fully grown fingers and toes, despite being a turtle. Olaf built him a gym, taught him to eat people meat, to work out, and to throw snowballs. 
+
+Rorik decided to go to the library to study up on Atka. He learned the basics of Frigoshian history, but got some new details on Atka's rise to power. Apparently, when he was executing the revolt, all of his adversaries killed themselves. Also, Magnus Schulz, the leader of the secret police, was apparently friends with Alric Grimvell when they were in the military together. 
+
+Ron went over to Rosie's apartment to check on her dog, Clark. He went inside and didn't see much, so he went back into the bedroom. Then, he heard some shuffling behind him. Peeking around the corner, he realized that there were a bunch of secret policemen here searching the house and dragging a black bad (supposedly with Clark in it.) Lukas turned them invisible, and then Ron placed a piece of paper with Symbol written on it in a place where Herr Schmidt would soon see it. He then teleported out of there. Lukas tried running away, but couldn't in time. Schmidt saw the symbol and the house erupted in a sphere of golden searing energy. Lukas was bloodied, and the secret policemen calmly exited the house. The dog was turned to ash in the process. They ran away.
+
+Tinkle Winkler went to go visit Vetle Ritva. Vetle was horrified at their presence, since his wife and infant daughter were inside and were in immediate danger if they knew they were associating with foreign spies. To Vetle's delight, all Tinkle Winkler wanted was feedback on his chips. He enthusiastically agreed. Tinkle Winkler left.
+
+Lukas went to Vetle Ritva's house as well. He learned that the bunker they went through weren't on *any* of Vetle's maps, even the new ones. Vetle put on a show kicking him out, and Lukas went home.
+
+Iona met up with Tinkle Winkler. While they were in a large public plaza, they made eye contact with a bald man with blonde eyebrows and pale skin. They knew, and he knew, and they knew that he knew, and he knew that they knew. He broke out into a sprint through the crowds and ducked into an office building and ran up a flight of stairs. They followed suit, and split up to cut him off. He threw boxes down at them, and Iona blocked them with an ice shield. He tumbled down a flight of stairs and dipped off into a crowd. He made an aggressive and panicked phone call, but had his phone sniped out of his hand by Iona with an incredibly water bolt shot. Tinkle Winkler pursued him in the crowd and got his "phone" (not really a phone.) He then ran up towards the constable and fabricated a story about being concerned about witnessing an assault nearby. The constable agreed to escort him home, and Iona and Tinkle Winkler backed off. 
+
+Ron then got an anonymous psychic message from an incredibly powerful source: "Go to the pit in the woods tonight at 5:00pm sharp. If you tell anyone about this, it won't happen. You have been blessed with his holy volition." It was incredibly suspicious, and very likely from the Wraith. But out of curiosity, Ron agreed to go. 
+
+### Chapter 24: Judge Doom
+It's about 5pm, and they all return home. It's still light out, and the blue sky is slowly starting to mix with the bright yellows of sunset. 
+
+Lukas spots a note on the ground that reads, "God's Holy Volition in 2 Days." Him and Rosie get into an argument, because instead of feeding and caring for their dog, they blew it up. They went upstairs into the study to hash it out.
+
+The Wraith was here. He takes it and puts it in his pocket. Everyone went to do their own things. Olaf started making noise with his door to get someone's attention to show off what's in his closet. Iona came downstairs, and they opened the door together, and saw Jaymin's mangled corpse on a pike in the center of the room. 
+
+Right as that was happening, they got a knock on the door. Tinkle Winkler ran to answer it. He looked up at the tall, slender frame of a man dressed in black. Behind him were ten identical men with dark circular glasses. He flashed a wide smile, revealing a set of dark red gums. His pupils adjusted to the light, and became disproportionately small compared to his large, bulging eyes. He spoke with a higher tone than they expected. 
+
+"Hello! My name is Magnus Schulz of the Frigoshian Secret Service. This is Herr Schmidt, Herr Gregor, Herr Isaac, Herr Adam, Herr Noah, Herr Paul, Herr Michael, Herr Robert, Herr Thomas, and Herr Samuel. May we come in?"
+
+Olaf started frantically cleaning what he could, and feeding the body parts to his turtle, Son. The rest of the Jaymin parts he started cramming under the floorboards. 
+
+Lukas ran Rosie into the attic and hid her under Iona's bed, in the same secret compartment as their corkboard. 
+
+"You don't mind if we set up some devices do you? We can't have you going anywhere or doing anything funny, can we?" Magnus said. Two men wheeled in a black metal box emitting a low humming noise. Magnus took a large iron key ring and inserted a special key into the top of the box. As he turned it, a glowing red pillar rose from the top of it. "Beautiful isn't it? I almost died getting it out of the Folcrinthian, but it was worth it." Every Ether user in the house felt their abilities get suddenly and sharply choked out. Like the wind was sucked out of their lungs. 
+
+"Don't worry if you feel a little bit of pressure. It's always such a bother when the men and the women I speak to try and... cheat their way away from me. All this does is suffocate local vents to the ether plane so that there won't be any funny business while I'm here." Some of his men began circling the house to block off any exits. 
+
+Magnus spotted the turtle gym in the living room, and said it was adorable. He sent his men through the house and retrieved everyone. Rorik was naked in the bath, and they watched him get dressed. Iona and Olaf were grabbed together. Lukas pretended to be... oh my god I can't believe I have to write this... jorking it in the attic to explain why he was so nervous and by himself. A plan so good it didn't do anything. Once they were all gathered together, he launched into a speech where he talked with Tinkle Winkler. 
+
+"Do you know what the Frigoshian public compares the secret police to?" Magnus said. 
+
+"No." Tinkle Winkler responded.
+
+"We're often called Frigoshia's immune system. All of our Frigoshian society functions a lot like a body, with each of the parts working together to contribute to the longevity of our people. But, in Frigoshia, just like in a body, sometimes there are things that work against the body. They take things from it that they don't deserve, they harm the body, and they try to spread their destructive behavior to the rest of the body. So, it's my job to find them, and eliminate them."
+"But, I disagree. Do you know why I disagree with that?"
+
+"No, I don't."
+
+"See, the immune system in the body does well to remove the foreign objects, but it only acts after the body has become infected. That gives it plenty of time to get out of control and do damage to the host. I find a comparison to something that slow insulting. Like any doctor would recommend, I practice preventative care; if I see or hear something that could endanger the body in the future, it's in my, and our, best interest, to remove it early. That's why I'm so good at what I do." Magnus started putting on black leather gloves. "In all my years in the secret police, not once has anyone gotten past me. Everyone thinks they can, but they can't, and don't. And my success perplexes people, because unlike others in positions like mine, I don't seem a particularly threatening man. Do you know what makes me such a good hunter?"
+
+"No..."
+
+"It's exactly *because* I don't think like most predators. You see, the viruses I seek to remove are much like the Lichen Spider. They try to hide themselves by looking like moss and bark, but the illusion is never perfect. Because, deep down, they aren't moss or bark, and a predator, like a bird, with good eyesight knows what differences to look for. And they don't have to know what every Lichen Spider might try to blend in, all they have to know is what normal moss and bark looks like, and then they can tell the difference. I know how Frigoshians look, act, and think, and I don't have to know what every virus looks like to be able to tell the difference."
+
+"So, all of this is to say. It is in your best interest to cooperate. Because if you try to lie to me, try to trick me into believing some half-baked story, I will know. And if I see anything that makes me think you're trying to hide what you really are, I'll do what I have to to make sure Frigoshia remains healthy, to protect the body in the future."
+"Do you understand?"
+
+"Yes." They all agreed.
+
+"Fantastic. Before we begin, I have to ask, is there anything you want to tell me now?"
+
+"No."
+
+"Is there anyone else in the house?"
+
+"Nope!"
+
+"Very well. My men are now going to do a simple search of the house while we speak. Is that alright?" 
+
+"Yep!"
+
+"Now, Herr Schmidt, Herr Gregor, Herr Isaac, and I will speak to you one by one. We'll ask you some simple questions, and if we don't find anything, then we move on. Does everyone understand?"
+
+Magnus spoke with them one by one. Olaf and Tinkle Winkler didn't know anything, and answered near perfectly. They made a couple minor slip ups, but they were largely cleared of suspicion. The only errors were that Olaf lied about his name, claiming he was "Timmy Jr," and Tinkle Winkler said that Jaymin stopped by but was killed by the "Tall Man."
+
+Rorik also answered near perfectly, but the compounding errors from the previous interviewees caused Rorik to improvise some elements of his story. He did well, but no one else knew his story, and it was very intricately crafted. He said they worked for a real spice trading company out of Delapagos called the "Black Jade," and that they worked for a man named Ron out of Holtgard. 
+
+By the time Iona got down there, his fate was mostly sealed. He got caught pretty quickly, and was put into a position in which he needed to reveal something. He had the choice between a full confession, in which he saved only himself, or blaming Lukas, who Magnus was already suspicious of. You see, Magnus knew that Lukas lied to the constable, and that he was being suspicious. Iona regretfully blamed Lukas for everything, saying they were brought here against their will, and that he saved Rosie and was likely hiding her in the house, and that he may have killed Jaymin. 
+
+Lukas came down next. They went through the same questions, and at this point, he knew that every single answer he gave was made up. He went through every lie he knew he told, and Lukas was backed into a corner. He decided to take the full blame for everything. He was apprehended, drugged, knocked unconscious, and taken out of the house. Magnus thanked them all for their cooperation, and said he'd be "back in the morning." Then they found Rosie. She was apprehended, drugged, knocked unconscious, and taken as well. Then, they left. 
+
+But what was Ron doing? He went into the woods and waited for a long time. Then, with two quick teleports from the Wraith, he got the bottom half of the note from way back when about Tommy. The full note read, "Tommy shouldn't play in the woods, but you can, friend." Ron was a little flattered, and played in the woods. He then went back home, feeling much more secure. He then learned all the crap that went down, and it clicked in his head. The Wraith didn't really have any reason to take him out into the woods other than to test their potential allyship. So, he only would've done it if he'd known what Magnus was going to do and didn't want Ron to be hurt. 
+
+They knew they were going to be executed the following morning. Rosie was executed in front of them, and then it was Lukas' turn. He was still incredibly drugged, and he was about to be brought onto the stage. In quite possibly the most insane, coordinated use of their abilities I'd ever seen, Ron disguised himself as Lee Lemberson, teleported to Lukas, used Feign Death to make him appear dead, and teleported away. The secret police didn't notice him, and so they thought that Lukas had died. They didn't want to deprive the people of a show, so they took his "dead" body to Leistungbourg to get a woman they sold into slavery to execute instead. Lukas woke up, but played dead. They threw his body into a lake, and the Wolves teleported him and everyone else a mile out of the city and into the mountains. 
+
+They had survived, they had saved Lukas, and they had left the capital. Unfortunately, Tinkle Winkler was left behind, their cover was about to be completely blown, and they could no longer return to the capital, ruining their mission. They were also now in the middle of nowhere. But they saved Lukas!
+

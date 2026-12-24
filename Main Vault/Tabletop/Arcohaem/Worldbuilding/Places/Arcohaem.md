@@ -81,6 +81,13 @@ See [[World History - Arcohaem]]
 - Nesholm
 
 ### The Tone
+**Where it is Now**
+- Dark. Little room for levity. 
+- Dead Serious. Doesn't poke fun at itself.
+- Epic. Themes of power, morality, justice, etc.
+- Emotional. Doesn't shy from making people feel things.
+
+**When it Started**
 - Adventurous. Doesn't involve the fate of the world right away.
 	- Boy this one went out the window fast
 - Fantastical. Industrial Era Arctic Clone Wars.

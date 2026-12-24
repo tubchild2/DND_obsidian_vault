@@ -30,7 +30,7 @@ aliases:
 - Surrounded by 10 secret policemen with dark circular glasses that look and behave identically
 
 **STATBLOCK**
-HP: 120
+HP: 130
 Speed: 30
 AC: 19
 
@@ -104,15 +104,15 @@ AC: 19
 - Robotic
 
 
-HP: 70
-Speed: 30
+HP: 200
+Speed: 35
 AC: 19
 
 | STAT | LEVEL | MODIFIER |
 | ---- | ----- | -------- |
 | STR  | 18    | 4        |
 | DEX  | 18    | 4        |
-| CON  | 16    | 3        |
+| CON  | 18    | 4        |
 | INT  | 16    | 3        |
 | WIS  | 20    | 5        |
 | CHA  | 16    | 3        |

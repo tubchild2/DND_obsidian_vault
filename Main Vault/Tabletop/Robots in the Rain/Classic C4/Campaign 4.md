@@ -13,7 +13,7 @@
 - Difficulty
 	- Logarithmic Saw Difficulty Curve
 	- Each arc, the difficulty the players face will begin easier than the last arc's climax, but end harder. 
-	- Arcs will escalate in difficult less over time until they reach the climax. 
+	- Arcs will escalate in difficulty less over time until they reach the climax. 
 	- Early difficulty escalation will be great. 
 - Mechanics
 	- Custom TTRPG
@@ -187,9 +187,9 @@ All manner of flora and fauna and science and magic and religion can all coexist
 
 **WORLDBUILDING ELEMENTS**
 - **Aiden's Magical Compounds**. Additional elements exist in this universe that can form new chemical compounds. They cannot be mined, and can only be formed in supernatural places. They make up the walls of dimensional citadels, they form the teeth of some monsters, etc. They're also made of atoms but have different behavior due to a variety of unknown factors. Allows for exotic materials. 
-- **Bioscientific Magic System**. Geography, terrain, temperatures, flora, and fauna in certain regions exist as extreme parodies of themselves. Plants can generate lightning, frogs can grow dynamite, and sand dunes can be a 100 stories tall. Any creature from all genres that you can imagine likely exist here. Allows for crazy monsters and aliens. 
+- **Bioscientific Magic System**. Geography, terrain, temperatures, flora, and fauna in certain regions exist as extreme parodies of themselves. Plants can generate lightning, frogs can grow dynamite, and sand dunes can be a 100 stories tall. Any creature from all genres that you can imagine likely exist here. Allows for exotic creatures. 
 - **Multiverse**. There are other universes, but they exist not because of changes, but because of communal belief they exist. This means each one serves a cosmic function or is really weird. Allows for exotic dimensions.
-- There's a room between those two rooms. Spatial anomalies exist on occasion as a product of local superstition. 
+- **There's a room between those two rooms**. Spatial anomalies exist on occasion as a product of local superstition. 
 
 **NPCs**
 - Burton Bowler. Has mental health issues including narcolepsy, schizophrenia, DID, and depression. One of his identities is one of the players at the table (it switches)
