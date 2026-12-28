@@ -34,26 +34,13 @@ The story is fundamentally about belief in oneself and self-development.
 - Prevents repetitive or mismatched characters.
 - Gain levels more often, but each level up is a smaller deal
 
-**Team Turn System C**
+**Team Turn System D**
 Focuses on speed, strategy, and collaboration over realism.
 - Entire teams go on the same round collaboratively
 	- Action resolution order can be decided however they want
 	- Multiple times faster, especially for large parties
 	- Only slows slightly when 4+ *teams* are in an encounter
 	- Prevents player check-out
-- Point system
-	- Each round, each player gets 2 points.
-	- They can give 1 point to another player, or use their points to do an action. 
-	- Moving costs 1 point, and everything else costs 2 points. 
-	- There is no limit to how many points you can use in a turn.
-	- You cannot have more than 8 points at one time.
-	- Points are represented by physical cards that can be traded.
-
-**Attacking**
-	Uses a damage reduction system instead of an AC system
-	Attacks always hit, but if they do less than your defense you take no damage
-	Damage is equal to the difference between the attack and your defense
-	Hopefully faster and simpler
 
 **Session 0**
 	Convey campaign expectations
@@ -150,121 +137,133 @@ Focuses on speed, strategy, and collaboration over realism.
 
 
 ### Worldbuilding Overview
-###### Cosmology
-**Key Words**
-Dreamspace
-	The "place" beyond everything where the cosmic collective of ideas and all forgotten ideas "are."
-	It was made by the Sleeper before everything and is his domain.
-	Some say this "place" *is* the Sleeper, and consequently, everything is. 
+### Cosmology
+###### Dreamspace
+**Dreamspace**
+	The "place" beyond everything where the cosmic collective of ideas an all forgotten ideas "are."
+	It was made by the Sleeper before everything, and is his domain.
+	Some say that Dreamspace *is* the Sleeper, and consequently, everything is. 
 
-The Sleeper
+**The Sleeper**
 	The first observer, and the creator of everything.
 	The Sleeper's eyelid (often called The Lid) is the gateway to the True Beyond. 
 
-The True Beyond
-	The real world, where the game is being played. 
-	The Sleeper's real body (the DM) is here, as is others of his kind. 
+**The True Beyond**
+	The real world beyond the sleeper.
+	Some theorize that the true beyond is another dreamspace, and that people who go to sleep create dreamspaces of their own. So, consequently, everything is recursive dreams.
 
-Cosmic Collective of Ideas
+**Cosmic Collective of Ideas**
 	The network of linking and branching ideas that represents all that was ever thought.
 	All ideas are anchored to the cosmic collective by related ideas, and to the observers that believe them.
 	If an idea's anchors are destroyed or forgotten, the idea will be severed and drift into Dreamspace. 
 
-Cosmic Pressure
+**Cosmic Pressure**
 	The force created by the cosmic collective that creates reality for all observers.
 	Ideas want to be the same. Ideas that contradict one another create cosmic pressure imbalances. 
 	Imbalances correct themselves by merging and birthing a hybrid idea to make neither idea contradictory. 
 
-Realms
-	Spaces created by cosmic pressure that the observers occupy.
-	The universe is the primary realm, but realms can form from extreme cosmic imbalances. 
-
-Observers
+**Observers**
 	Sentient beings that experience stimuli created by cosmic pressure and react by producing ideas. 
 	They are capable of infinite reproduction at any time if exposed to the correct stimuli.
 
-Primordials
-	Observers that represent the cosmic collective of a single idea, and command the cosmic pressure associated with it. Typically not intelligent or self aware; they seek the reproduction and longevity of their given idea. They can be people, monsters, animals, places, objects, etc. They typically have their own realms. They might not even know they exist.
-	They might form from Spacebabies in Dreamspace latching onto ideas. They could form from observers personifying ideas in their subconscious. They could also form from the extreme cosmic pressure created by some ideas requiring some kind of stabilizing agent. 
-	Whatever the origin, they're horrifically powerful. 
+###### Reality
+**Realms**
+	Spaces created by cosmic pressure that the observers occupy.
+	The universe is the first and primary realm, but realms can form from extreme cosmic imbalances.
 
-Life
+**Primordials**
+- Observers that represent the cosmic collective of a single idea, and command the cosmic pressure associated with it.
+- Typically not intelligent or self aware; they seek the reproduction and longevity of their given idea. They may not be aware of their own existence.
+- They can be people, monsters, animals, places, objects, etc. Most of them have their own realms.
+- Whatever the origin, they're horrifically powerful. 
+	- They might form from Spacebabies in Dreamspace latching onto ideas. 
+	- They could form from observer's subconscious personification of concepts.
+	- They could also form as stabilizing agents to control the vast power of ancient concepts
+
+**Life**
 	Observers that have physical forms and experience reality within the realms.
-	They reproduce according to the rules of their form of life. 
+	They live and reproduce according to the rules of their form of life. 
 
-Celestials
-	Life created by Primordials to enforce their will and perpetuate their concepts. Operating on a realm destroying level. 
+**Celestials**
+	Life created by Primordials to enforce their will and perpetuate their concepts. 
+	Operating on a realm destroying level. 
 
-Celestial Servants
-	Life created by Celestials to enforce their will. Operating on a deity destroying level.
+**Celestial Servants**
+	Life created by Celestials to enforce their will. 
+	Operating on a deity destroying level.
 
-Deities
+**Deities**
 	Life created by the collective belief of a number of people of a given faith that occupy a new realm. Operating on a planet destroying level. 
 
-Manifest Entities
-	Life created by the collective belief of a number of people in the same realm the manifest entity now exists in. Operating on a city destroying level. 
+**Manifest Entities**
+	Life created by the collective belief of a number of people in the same realm the manifest entity now exists in. 
+	Operating on a village to planet destroying level. 
 
-The Book of Madness
+###### Magic..?
+**The Book of Madness**
 	A book available in most realms that details the laws of the cosmos. It's accepted as fact, but no one bothers reading it because it doesn't make sense, the mind naturally rejects it, it takes years to break your mind enough to understand it, and because understanding it makes you become aberrational life or a Spacebaby.  
+	Someone can tell you a table isn't real, and you can think a table isn't real, but your hand isn't going to go through it unless you seriously break your brain.
 
-Aberrational Life
-	Observers that have destroyed their own understanding of reality to a degree that they have a limited understanding of their own nature. The cosmic imbalances created by their thoughts are so extreme that they can will things into existence. Unfortunately, this process makes them fundamentally insane, and driven by whatever primitive drives fuel their newfound set of beliefs. Additionally, if they aren't careful, they'll Spacebaby. Operating on a wildly unpredictable level of power, but typically they Spacebaby before they gain enough power to destroy realms. 
+**Aberrational Life**
+	Observers that have destroyed their own understanding of reality to a degree that they have a limited understanding of their own nature. The cosmic imbalances created by their thoughts are so extreme that they can will things into existence. Unfortunately, this process makes them fundamentally insane, and driven by whatever primitive drives fuel their newfound set of beliefs. Additionally, if they aren't careful, they'll Spacebaby. 
+	They operate on a wildly unpredictable level of power, but typically they Spacebaby before they gain enough power to destroy realms. 
 
-Spacebaby
-	(verb) Breaking your perception of reality to the degree that you sever all of your anchors to reality and ascend to Dreamspace.   
-	(noun) a term for observers that exist in Dreamspace. They aren't any form of life, and they aren't primordials. Without many ties to reality, they often drift into Dreamspace and are forgotten. They don't really do anything since they don't experience enough to think or experience anything. 
+**Spacebaby**
+	(verb) 
+		Breaking your perception of reality to the degree that you sever all of your anchors to reality and ascend to Dreamspace.   
+	(noun) 
+		A term for observers that exist in Dreamspace. They aren't any form of life, and they aren't primordials. Without many ties to reality, they often drift into Dreamspace and are forgotten. They don't really do anything since they don't experience enough to think or experience anything. 
 
-Magic
+**Magic**
 	Anything that couldn't exist in the True Beyond, but (due to cosmic pressure enforcement) exists here.
 
-Magic System
+**Magic System**
 	A pressure enforced system of ideas that couldn't exist in the True Beyond but exists here.
+	Usually an evolved branch of pseudoscience.
 
 
-
-**Laws of the Cosmos**
-Law I: Law of Observation
+###### Laws
+**Law I: Law of Observation**
 	All ideas come from and are expanded by observers; they cannot grow from nothing.
 
-Law II: Law of Anchors
+**Law II: Law of Anchors**
 	Ideas will be anchored to the cosmic collective by any acknowledgement of their existence. 
 
-Law III: Law of Longevity
-	Ideas will be anchored to the cosmic collective forever unless its anchors are destroyed. 
+**Law III: Law of Longevity**
+	Ideas will remain anchored to the cosmic collective forever unless its anchors are destroyed. 
 
-Law IV: Law of Pressure
+**Law IV: Law of Pressure**
 	All ideas want to be true and exert cosmic pressure on reality to enforce themselves.
 	The larger the role in the cosmic collective, the more cosmic pressure is produced. 
 	This pressure is experienced by observers which creates reality.
 
-Law V: Law of Equalization
+**Law V: Law of Equalization**
 	Contradictory ideas create cosmic pressure imbalances that want to equalize. 
 	Cosmic pressure imbalances will equalize along the path of least resistance by birthing a hybrid idea to bridge the contradiction. 
 
-Law VI: Law of Discord
-	Because observed phenomena form the basis of normalcy for observers, the ideas produced by all systems of observers will trend towards chaos. 
+**Law VI: Law of Discord**
+	Because observed phenomena form the basis of normalcy for observers, the ideas produced by all systems of observers will trend towards chaos.
 
-Law VII: Law of Magic
-	The less contradictory a system of magic is, and the more cosmic pressure it has reinforcing it, the less it effects your mind. Conversely, believing and using a system that doesn't make sense and has no basis melts your brain (See Spacebaby).
+**Law VII: Law of Magic**
+	The more logical and popular a system of magic is, the less it effects your mind.
+	Conversely, believing and using a system that is actively illogical and has no basis can melt your brain.
+		(See Spacebaby)
 
-Law VIII: Law of Digression
-	Time isn't a strict linear progression of cause and effect. If an imbalance exists that's designed in such a way that it's somehow easiest to correct by altering time, it'll happen. 
+**Law VIII: Law of Digression**
+	Time isn't a strict linear progression of cause and effect. If an imbalance exists that's designed in such a way that the most logical correction for the universe is to alter time, it'll happen.
 
-Law IX: Law of Exotic Matter
-	Not everything obeys the laws of physics, so additional elements can exist that can form new chemical compounds. They can't be mined, and can only be found in supernatural places. Can't be treated the same way traditional matter can, as it's teeming with cosmic pressure. 
+**Law IX: Law of Exotic Matter**
+	Not everything obeys the laws of physics, so additional elements can exist that can form new chemical compounds. They can't be mined, and can only be found in supernatural places. They can't be treated the same way traditional matter can, as it's teeming with cosmic pressure. 
 
-
-**Cosmic History**
-1. Something in the True Beyond created the Sleeper. 
-2. The Sleeper "dreamt" and "created" Dreamspace, and the first few observers. 
-3. The first few observers created the ideas of thought, duality, space and matter, cause and effect, good and evil, and life and death. 
-4. The observers replicated into life within the first realm (the Universe), creating sentience. 
-5. The universe at this time was very empty, but as life expanded, so did the cosmic collective, causing a rapid explosion of ideas. 
-6. Primordials and additional realms began to form as the cosmic collective exploded and created extreme cosmic pressure imbalances. 
+###### Cosmic History
+When the dream began, the sleeper created the first few observers in Dreamspace. 
+They created the ideas of thought, duality, space and matter, cause and effect, good and evil, and life and death.
+The observers replicated into life within the first realm (the Universe), creating sentience. 
+Life and the cosmic collective exponentially expanded from here.
+The new levels of cosmic pressure led to the creation of new realms and primordials.
 
 
-
-###### The Realms
+### The Realms
 **Other Realms**
 Some exist for religions, for primordials, for performing cosmic functions, and more. 
 Some crazy and cool creatures live out here.
@@ -279,9 +278,7 @@ People have trains and guns and are expanding to new parts of the world.
 
 ### Narrative Overview
 ###### Plot Synopsis
-The players begin from absolutely nothing and defeat a rising evil force. Their belief in themselves and their own progress is indicative of the themes of individuality and resisting dogma. 
-
-AOT: The Primordial of Doom. The embodiment of gloom, cynicism, fear, ennui, and anomie, and the antithesis to individuality, fun, and whimsy. Less an entity and more an abstract force that wants to choke out joy, and occasionally wills things into reality to correct the multiverse. Cannot be killed. Resides in AOTI. A melty soup of green and purple gasses and faces that fills his whole realm. All that AOT and his servants want is to choke out any opposing concepts to make AOT the dominant force in existence. All other primordials want to do this too.
+AOT: The Primordial of Doom. The embodiment of gloom, cynicism, fear, ennui, and anomie, and the antithesis to individuality, fun, and whimsy. Less an entity and more an abstract force that wants to choke out joy, and occasionally wills things into reality to correct the multiverse. Cannot be killed. Resides in AOTI. A melty soup of green and purple gasses and faces that fills his whole realm. All that AOT and his servants want is to choke out any opposing concepts to make AOT the dominant force in existence.
 
 AORTI / AOTI: AOT's realm beyond all. A sickly purple and green expanse of rot, coursing with AOT's power. AOT is literally in the air. 
 
@@ -305,18 +302,23 @@ His powers include
 - Super Constitution
 - Super Dexterity
 
-
-Along their journey, they encounter trials and doubts from their family, friends, communities, governments, religions, media, and even from themselves that try and convince them that they can't defeat AOTH. These stem from psychophobia, ableism, ageism, racism, sexism, classism, role conflict, role strain, ignorance, ideological imperialism, and even the forces of AOTH themselves. 
+Along their journey, they encounter trials and doubts from their family, friends, communities, governments, religions (?), media, and even from themselves that try and convince them that they can't defeat AOTH. These stem from psychophobia, ableism, ageism, racism, sexism, classism, role conflict, role strain, ignorance, ideological imperialism, and the forces of AOTH themselves. 
 
 Then, they overcome these challenges, encounter self fulfilling prophecies, learn how beliefs affect our senses of self, get a glimpse of the inner workings of the universe, and learn to take control of their convictions. These recontextualize everything and give them more hope. Before the finale, they gain the favor of another celestial.
 
 The physical final boss is AOTH. AOTH is petty, so once he loses, he opens a gateway to AOT, who appears and is an eldritch nightmare, and the thematic final boss. The collective belief that they are the prophesied heroes, both from the players, and from those they brought hope to, weaken AOT enough for them to banish him with an actual miracle and disintegrate AOTH. They save the Earth, and can retire now that they've fulfilled the prophecy.  
 
+```
+ALTERATIONS
+- DEIMOS is going to be the major villain leading the invasion of Earth
+- He'll be petty and summon AOTH in the final battle
+- AOT won't show up since he doesn't have a physical form probably and is more of a full dimension
+```
 
 
 ###### Characters
 **Burton Bowler**
-	Has mental health issues including narcolepsy, schizophrenia, DID, and depression. One of his identities is one of the players at the table (it switches)
+	Has mental health issues including narcolepsy, schizophrenia, DID, and depression. One of his identities is one of the players at the table (it switches between players).
 
 **Stanley**
 	A man cursed with hearing the DM (the Sleeper) speak. He reacts to what the DM says and follows the party as an observer. He's going insane which is granting him a lot of power he can't really control. He's schizophrenic. 

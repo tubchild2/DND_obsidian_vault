@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f9defadaa6a9ac28",
+        "id": "2aa948ba391f2124",
         "type": "tabs",
         "children": [
           {
-            "id": "75e3619334418025",
+            "id": "c76e83e1a1a9be48",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tabletop/Arcohaem/Story/Sessions/Part 8 (ALT) - You Seem a Good Man.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Part 8 (ALT) - You Seem a Good Man"
+              "title": "New tab"
             }
           }
         ]
@@ -174,8 +170,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-5e-statblocks:Open Creature pane": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": true,
       "switcher:Open quick switcher": true,
@@ -185,11 +179,16 @@
       "templates:Insert template": true
     }
   },
-  "active": "75e3619334418025",
+  "active": "c76e83e1a1a9be48",
   "lastOpenFiles": [
+    "Tabletop/Robots in the Rain/Robots in the Rain.md",
+    "Stories and Projects/TTE/Versions/TTE-v3.1.md",
+    "Stories and Projects/Rock n' Roll Space Patrol 2/Rock n' Roll Space Patrol - Action is Go!.md",
+    "Stories and Projects/Rock n' Roll Space Patrol 2",
+    "RITR-cosmology-v3.md",
+    "Tabletop/Arcohaem/Story/Sessions/Part 8 (ALT) - You Seem a Good Man.md",
     "Tabletop/Arcohaem/Story/Plots/Arcohaem v7.md",
     "Tabletop/Arcohaem/Story/Sessions/Part 8 - Premonition.md",
-    "Tabletop/Arcohaem/Story/Sessions/Part 8 (ALT) - You Seem a Good Man.md",
     "Tabletop/Arcohaem/Worldbuilding/Places/Frigoshia/Torhild.md",
     "Tabletop/Arcohaem/Worldbuilding/Places/Frigoshia/Thallwell.md",
     "Notes/Physics/Physics Notes 6 - Projectile Motion.md",
@@ -202,17 +201,13 @@
     "Stories and Projects/TTE/TTE-v3.1-def_char.md",
     "Stories and Projects/TTE/TTE-v3.1-catalogue.md",
     "Stories and Projects/TTE/Tests/TTE-v3.0-catalogue.md",
-    "Stories and Projects/TTE/Versions/TTE-v3.1.md",
     "Stories and Projects/TTE/Tests/TTE-v3.0-t1.md",
     "Stories and Projects/TTE/Tests/TTE-v3.0-def_char.md",
     "Stories and Projects/TTE/Versions/TTE-v3.0.md",
     "Vault Overview.md",
     "Stories and Projects/Raiders/Raiders.md",
-    "Tabletop/Robots in the Rain/Robots in the Rain.md",
     "Spirituality/MakeDisciples - Luca Dale - 12.24.26 - v1.md",
     "Tabletop/Robots in the Rain/Classic C4/Campaign 4.md",
-    "Notes/Physics/Physics Overview.md",
-    "5m Talk - What Does the Bible Say About Worshipping Images.md",
     "Stories and Projects/TTE/References",
     "Stories and Projects/TTE/Media",
     "Stories and Projects/TTE/Media/hd-lvl.png",
@@ -234,7 +229,6 @@
     "Tabletop/Arcohaem/Media/Pictures/Compact Radio.avif",
     "Tabletop/Arcohaem/Media/Pictures/Unconfirmed 540309.crdownload",
     "Tabletop/Arcohaem/Media/Pictures/Marrek's Dagger.jpg",
-    "Tabletop/Arcohaem/Media/Pictures/Unconfirmed 3013.crdownload",
     "Tabletop/Arcohaem/Media/Pictures/Characters/Lord Ham.jpg",
     "Tabletop/Arcohaem/References/Republic Hierarchy.canvas",
     "Tabletop/Arcohaem/References/Frigoshian Hierarchy.canvas",
